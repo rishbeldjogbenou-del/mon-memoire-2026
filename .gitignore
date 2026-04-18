@@ -1,0 +1,22 @@
+# Fichiers Eclipse
+.classpath
+.project
+.settings/
+
+# Dossiers générés
+bin/
+build/
+WebContent/WEB-INF/lib/
+
+# Serveur (Tomcat, etc.)
+.tomcatplugin
+*.war
+*.ear
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Config base de données (à adapter selon ton fichier)
+src/db.properties
+src/config.properties
